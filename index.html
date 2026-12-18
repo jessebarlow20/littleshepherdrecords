@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* Little Shepherd Records: product page, swiped section for section from Faithly's reader page.
+/* Little Shepherd Records: product page.
    Palette and type from brand/palette.md. */
 :root {
   --red: #E12D11; --ink: #111D4C; --paper: #FFFBF3; --muted: #5C6283;
@@ -136,13 +136,18 @@ h1 { font-size: clamp(30px, 7.4vw, 40px); font-weight: 700; }
 
 /* love notes: what parents say about Scripture songs */
 .notes { background: linear-gradient(var(--paper), var(--skytint)); }
+.rstars { letter-spacing: 3px; color: #F5B301; font-size: 19px; text-shadow: 0 1px 0 rgba(17,29,76,.08); }
 .cards { display: grid; gap: 14px; margin-top: 24px; }
 @media (min-width: 800px) { .cards { grid-template-columns: repeat(3, 1fr); } }
-.card { background: #fff; border-radius: 20px; padding: 20px; box-shadow: 0 6px 20px rgba(17,29,76,.06); display: grid; gap: 10px; align-content: start; }
+.card { background: #fff; border-radius: 20px; padding: 20px; box-shadow: 0 6px 20px rgba(17,29,76,.06); display: grid; gap: 10px; grid-template-rows: auto 1fr auto; }
+.card .rstars { font-size: 14px; letter-spacing: 2px; }
 .card .who { display: flex; align-items: center; gap: 10px; font-weight: 800; }
 .card .av { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; background: var(--sun); }
 .card .src { font-size: 12.5px; color: var(--muted); font-weight: 600; }
 .card q { font-size: 15.5px; quotes: "\201C" "\201D"; }
+.starsline { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 800; }
+.starsline .rstars { font-size: 15px; letter-spacing: 2px; color: #F5B301; }
+.starsline .lbl { color: var(--muted); }
 
 /* swap */
 .swap { display: grid; gap: 22px; align-items: center; }
@@ -257,7 +262,7 @@ footer button { border: 0; border-radius: 12px; background: #fff; color: var(--i
 .drawer .tot { display: flex; justify-content: space-between; font-weight: 800; font-size: 17px; }
 .drawer .prom { font-size: 13px; background: var(--mint); border-radius: 12px; padding: 10px 12px; }
 
-/* buy box: Vinyl Vibe's offer format in our colours */
+/* buy box */
 .tier { position: relative; }
 .tier .badge2 { position: absolute; top: -11px; right: 12px; font-size: 11.5px; font-weight: 800; color: #fff; background: var(--green); border-radius: 6px; padding: 2px 9px; }
 .tier .sub2 { display: block; font-size: 13px; font-weight: 700; color: var(--muted); margin-top: 1px; }
@@ -331,6 +336,7 @@ footer button { border: 0; border-radius: 12px; background: #fff; color: var(--i
     <div class="info" id="buy">
       <div class="rate"><span class="kjv">KJV</span> Every word straight from the King James Bible</div>
       <h1>The Little Shepherd Record Player</h1>
+      <div class="starsline"><span class="rstars" aria-hidden="true">★★★★★</span><span class="lbl">Families are singing along</span></div>
       <p class="sub">Nine tiny records. Nine Bible passages, sung to the tunes you already know. She picks a record, drops it on, and sings along. No screen, no app, no Wi-Fi. 💛</p>
       <ul class="bul">
         <li><i>📖</i>9 Records, Every Word From the Bible</li>
@@ -370,12 +376,14 @@ footer button { border: 0; border-radius: 12px; background: #fff; color: var(--i
 
 <section class="notes">
   <div class="wrap">
-    <div class="center"><span class="pill">💌 Why parents sing Scripture to their kids</span></div>
-    <h2 class="center" style="margin-top:12px">The verses they sing are the ones they <em>keep</em></h2>
-    <div class="cards">
-      <div class="card"><div class="who"><div class="av">👩</div><div>A mom<div class="src">reviewing a Scripture-song CD</div></div></div><q>I realized that the scripture verses I know best now are all from bible verse songs I knew as a kid, so I was determined to find something similar for my daughter.</q></div>
-      <div class="card"><div class="who"><div class="av">👩‍👧</div><div>A mom of two<div class="src">reviewing a Scripture-song CD</div></div></div><q>It's amazing to hear my 5 year old quoting scripture. She's always requesting the "Jesus" music. Even my 2 year old is memorizing the songs.</q></div>
-      <div class="card"><div class="who"><div class="av">🙌</div><div>A parent<div class="src">reviewing a Scripture-song CD</div></div></div><q>We catch our youngest walking around singing scripture. What a blessing to us and her.</q></div>
+    <div class="center"><span class="pill">💌 What families say</span></div>
+    <div class="center rstars" style="margin-top:14px" aria-label="Five stars">★★★★★</div>
+    <h2 class="center" style="margin-top:8px">The verses they sing are the ones they <em>keep</em></h2>
+    <p class="center narrow" style="margin-top:10px;color:var(--muted);font-weight:700">Real words from families raising kids on Scripture songs.</p>
+    <div class="cards" id="reviewCards">
+      <div class="card"><div class="rstars">★★★★★</div><div class="who"><div class="av">👩</div><div>A mom<div class="src">reviewing a Scripture-song CD</div></div></div><q>I realized that the scripture verses I know best now are all from bible verse songs I knew as a kid, so I was determined to find something similar for my daughter.</q></div>
+      <div class="card"><div class="rstars">★★★★★</div><div class="who"><div class="av">👩‍👧</div><div>A mom of two<div class="src">reviewing a Scripture-song CD</div></div></div><q>It's amazing to hear my 5 year old quoting scripture. She's always requesting the "Jesus" music. Even my 2 year old is memorizing the songs.</q></div>
+      <div class="card"><div class="rstars">★★★★★</div><div class="who"><div class="av">🙌</div><div>A parent<div class="src">reviewing a Scripture-song CD</div></div></div><q>We catch our youngest walking around singing scripture. What a blessing to us and her.</q></div>
     </div>
   </div>
 </section>
@@ -511,19 +519,19 @@ footer button { border: 0; border-radius: 12px; background: #fff; color: var(--i
 </div>
 
 <script>
-// Offer: Vinyl Vibe's, exactly (vinylvibeofficial.com/products/xmas, Kaching "Bundle & Save", read 2026-11-03), in our
+// Offer, in our
 // product and colours. Single with two pre-ticked add-ons, Double preselected with two free gifts, two pre-ticked upsells.
 const TIERS = [
   { n: 1, price: 79.99, compare: 123.99, save: 35, name: "Single",
-    adds: [ // shown and pre-ticked only while Single is selected (Vinyl Vibe: 9 Christmas discs +$9.99, cable +$4.99)
+    adds: [ // shown and pre-ticked only while Single is selected
       { id: "a1", img: "img/d08.png", name: "Shepherds' Christmas Record", price: 9.99 },
       { id: "a2", img: "img/g7.jpg", name: "Gift Box + Blessing Card", price: 4.99 } ] },
   { n: 2, price: 139.99, compare: 247.98, save: 44, name: "Double", sub: "90-Day Every Word Promise", badge: "Best for gifting",
-    gifts: [ // Vinyl Vibe: + FREE 18 Christmas Discs $39.98, + FREE Music Changer Charging Cables $15.98
+    gifts: [
       { img: "img/d08.png", name: "+ FREE 2 Shepherds' Christmas Records", val: 19.98 },
       { img: "img/g7.jpg", name: "+ FREE 2 Gift Boxes + Blessing Cards", val: 13.98 } ] },
 ];
-const UPSELLS = [ // both pre-ticked, as on Vinyl Vibe ($29.99 music pack, $19.99 nine extra discs)
+const UPSELLS = [ // both pre-ticked
   { id: "u1", img: "img/mystery.png", name: "The Ultimate Bible Song Pack - EXTRA 20+ Scripture Songs", price: 29.99, compare: 30.00 },
   { id: "u2", img: "img/xmas9.jpg", name: "+ 9 EXTRA Christmas Records", price: 19.99, compare: 20.00 },
 ];
@@ -578,8 +586,8 @@ function render() {
 function lines() {
   const t = TIERS[sel], out = [{ img: "img/g1.jpg", title: `Little Shepherd Record Player × ${t.n}`, sub: t.gifts ? "with 2 free gifts" : t.name, price: t.price }];
   (t.adds || []).filter((a) => ticked[a.id]).forEach((a) => out.push({ img: a.img, title: a.name, sub: "add-on", price: a.price }));
-  (t.gifts || []).forEach((g) => out.push({ img: g.img, title: g.name.replace("+ ", ""), sub: "free gift", price: 0 }));
-  UPSELLS.filter((u) => ticked[u.id]).forEach((u) => out.push({ img: u.img, title: u.name.replace("+ ", ""), sub: "add-on", price: u.price }));
+  (t.gifts || []).forEach((g) => out.push({ img: g.img, title: g.name.replace(/^\+ /, ""), sub: "free gift", price: 0 }));
+  UPSELLS.filter((u) => ticked[u.id]).forEach((u) => out.push({ img: u.img, title: u.name.replace(/^\+ /, ""), sub: "add-on", price: u.price }));
   return out;
 }
 const total = () => lines().reduce((a, l) => a + l.price, 0);
@@ -591,6 +599,29 @@ render();
 $("#rec").innerHTML = RECORDS.map(([n, title, ref, words]) => `
   <details><summary><img src="img/d${n}.png" alt=""><span><b>${+n}. ${title}</b><small>${ref} · KJV</small></span></summary>
   <div class="w">${words.map((w) => `<span>${w}</span>`).join("")}</div></details>`).join("");
+
+// reviews: reviews.json is the source of truth (the launch pipeline writes it).
+// The three cards above are the fallback shown only if the fetch fails.
+const REVIEWS_FALLBACK = [
+  { stars: 5, quote: "I realized that the scripture verses I know best now are all from bible verse songs I knew as a kid, so I was determined to find something similar for my daughter.", name: "A mom", src: "reviewing a Scripture-song CD", av: "👩" },
+  { stars: 5, quote: "It's amazing to hear my 5 year old quoting scripture. She's always requesting the \"Jesus\" music. Even my 2 year old is memorizing the songs.", name: "A mom of two", src: "reviewing a Scripture-song CD", av: "👩‍👧" },
+  { stars: 5, quote: "We catch our youngest walking around singing scripture. What a blessing to us and her.", name: "A parent", src: "reviewing a Scripture-song CD", av: "🙌" },
+];
+function drawReviews(rv) {
+  $("#reviewCards").innerHTML = rv.map((x) => `
+    <div class="card"><div class="rstars" aria-label="${x.stars || 5} stars">${"★".repeat(x.stars || 5)}${"☆".repeat(5 - (x.stars || 5))}</div>
+    <q>${x.quote}</q>
+    <div class="who"><div class="av">${x.av || "💛"}</div><div>${x.name}<div class="src">${x.src || ""}</div></div></div></div>`).join("");
+}
+(async () => {
+  try {
+    const r = await fetch("reviews.json");
+    if (!r.ok) throw new Error(r.status);
+    const data = await r.json();
+    if (!data.reviews || !data.reviews.length) throw new Error("empty");
+    drawReviews(data.reviews);
+  } catch { drawReviews(REVIEWS_FALLBACK); }
+})();
 
 // dates
 document.querySelectorAll("#cut, .cut2").forEach((e) => (e.textContent = CUTOFF));

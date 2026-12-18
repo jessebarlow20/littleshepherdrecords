@@ -1,0 +1,70 @@
+{
+  "product": "little-shepherd-record-player",
+  "updated": "2026-12-18",
+  "note": "Real quotes, word for word, mined from public Scripture-song CD and Bible-player reviews (Christianbook). The src line says what the family was reviewing. Never fabricate a quote, a name or a number here.",
+  "reviews": [
+    {
+      "stars": 5,
+      "quote": "I realized that the scripture verses I know best now are all from bible verse songs I knew as a kid, so I was determined to find something similar for my daughter.",
+      "name": "A mom",
+      "src": "reviewing a Scripture-song CD",
+      "av": "👩"
+    },
+    {
+      "stars": 5,
+      "quote": "It's amazing to hear my 5 year old quoting scripture. She's always requesting the \"Jesus\" music. Even my 2 year old is memorizing the songs.",
+      "name": "A mom of two",
+      "src": "reviewing a Scripture-song CD",
+      "av": "👩‍👧"
+    },
+    {
+      "stars": 5,
+      "quote": "We catch our youngest walking around singing scripture. What a blessing to us and her.",
+      "name": "A parent",
+      "src": "reviewing a Scripture-song CD",
+      "av": "🙌"
+    },
+    {
+      "stars": 5,
+      "quote": "The verse stays in their heads (and yours too) but doesn't drive us nuts.",
+      "name": "A mom",
+      "src": "reviewing a Scripture-song CD",
+      "av": "🎵"
+    },
+    {
+      "stars": 5,
+      "quote": "These songs use Bible verses, and without even realizing it, the kids learn Bible verses by heart. I just bought these this past month for my new granddaughter.",
+      "name": "A grandma",
+      "src": "reviewing a Scripture-song CD",
+      "av": "👵"
+    },
+    {
+      "stars": 5,
+      "quote": "I am so excited to find verses set to music that both the kids and I want to play over and over. I find myself singing these songs throughout my day.",
+      "name": "A mom",
+      "src": "reviewing a Scripture-song CD",
+      "av": "🎶"
+    },
+    {
+      "stars": 5,
+      "quote": "My kids (3 & 5) only want to listen to these in the car now. They walk around singing and quoting the verses all the time.",
+      "name": "A mom of two",
+      "src": "reviewing a Scripture-song CD",
+      "av": "🚗"
+    },
+    {
+      "stars": 5,
+      "quote": "The best gift I've ever bought for any of my young grandchildren. My granddaughter did not put this down for days, slept with it on her night stand.",
+      "name": "A grandma",
+      "src": "reviewing a Bible-songs player",
+      "av": "🎁"
+    },
+    {
+      "stars": 5,
+      "quote": "Purchased this for our 2 year old grandson for Christmas. It's a hit!!! He Loves it.",
+      "name": "A grandma",
+      "src": "reviewing a Bible-songs player",
+      "av": "🎄"
+    }
+  ]
+}
